@@ -1,0 +1,21 @@
+ID;createdAt;createdBy;descr;owner;timeline
+20466921-7d57-4e76-b14c-e53fd97dcb11;2019-10-24;SYSTEM;SLA violation: authorize account manager to offer service credits for recent delivery issues;suitable BuPa;Q2 2020
+20466921-7d57-4e76-b14c-e53fd97dcb12;2019-10-24;SYSTEM;"SLA violation: review third party contractors to ease service delivery challenges; trigger budget review";suitable BuPa;Q3 2020
+20466921-7d57-4e76-b14c-e53fd97dcb13;2019-10-24;SYSTEM;Embargo violation: investigate source of shipment request, revoke authorization;SFSF Employee with link possible?;29.03.2020
+20466921-7d57-4e76-b14c-e53fd97dcb14;2019-10-24;SYSTEM;Embargo violation: review shipment proceedure and stop delivery until further notice;SFSF Employee with link possible?;01.03.2020
+ID;createdAt;createdBy;descr;owner;timeline
+20000000-0000-0000-0000-000000000001;2020-01-12;SYSTEM;Implement multi-factor authentication;Security Team;Q1 2020
+20000000-0000-0000-0000-000000000002;2020-01-15;SYSTEM;Conduct security audit and penetration testing;Security Team;Q1 2020
+20000000-0000-0000-0000-000000000003;2020-01-18;SYSTEM;Encrypt sensitive customer data;IT Team;Q2 2020
+
+20000000-0000-0000-0000-000000000004;2020-02-18;SYSTEM;Set up system monitoring alerts;IT Operations;Q1 2020
+20000000-0000-0000-0000-000000000005;2020-02-20;SYSTEM;Improve server infrastructure;IT Operations;Q2 2020
+20000000-0000-0000-0000-000000000006;2020-02-25;SYSTEM;Introduce failover mechanisms;IT Operations;Q2 2020
+
+20000000-0000-0000-0000-000000000007;2020-03-22;SYSTEM;Hire compliance experts;Compliance Team;Q2 2020
+20000000-0000-0000-0000-000000000008;2020-03-25;SYSTEM;Update internal policies;Compliance Team;Q2 2020
+20000000-0000-0000-0000-000000000009;2020-03-28;SYSTEM;Conduct compliance training sessions;HR Team;Q3 2020
+
+20000000-0000-0000-0000-000000000010;2020-04-28;SYSTEM;Identify alternate suppliers;Procurement Team;Q2 2020
+20000000-0000-0000-0000-000000000011;2020-04-30;SYSTEM;Increase inventory buffer;Operations Team;Q2 2020
+20000000-0000-0000-0000-000000000012;2020-05-02;SYSTEM;Optimize logistics planning;Logistics Team;Q3 2020
